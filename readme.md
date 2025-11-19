@@ -17,6 +17,11 @@ This script uses tar to compress (.tar.gz) and decompress files, and provides a 
 
 
 **Features**
+
+
+
+
+
 1.Compress any file into .tar.gz
 
 
