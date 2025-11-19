@@ -1,4 +1,4 @@
-**File Compression Tool — Shell Script**
+**A. File Compression Tool — Shell Script**
 
 A simple and interactive file compression and decompression tool written in Shell Script.
 
@@ -16,7 +16,7 @@ This script uses tar to compress (.tar.gz) and decompress files, and provides a 
 
 
 
-**Features**
+**B. Features**
 
 
 
@@ -42,7 +42,7 @@ This script uses tar to compress (.tar.gz) and decompress files, and provides a 
 
 
 
-**Project Structure**
+**C. Project Structure**
 
 
 
@@ -61,7 +61,7 @@ This is the main executable script.
 
 
 
-**Requirements**
+**D. Requirements**
 
 
 
@@ -87,7 +87,7 @@ This is the main executable script.
 
 
 
-**How to Run the Script**
+**E. How to Run the Script**
 
 
 
@@ -117,7 +117,7 @@ and the run script : ./Compression_tool.sh
 
 
 
-**Menu Options**
+**F. Menu Options**
 Once the script starts, you will see:
 
 =====================================
@@ -166,7 +166,7 @@ Quits the program
 
 
 
-**Notes**
+**G. Notes**
 
 
 The script only works on files located in the current directory.
