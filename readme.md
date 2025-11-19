@@ -134,18 +134,44 @@ Enter your choice (1-4):
 
 
 1️⃣ Compress a file
+
+
 Enter the filename (must exist in the current directory)
+
+
 Creates: filename.tar.gz
+
+
 2️⃣ Decompress a file
+
+
 Enter the .tar.gz filename
+
+
 Extracts the contents into the current directory
+
+
 3️⃣ List compressed files
+
+
 Shows all *.tar.gz files in the current directory
+
+
 4️⃣ Exit
+
+
 Quits the program
 
 
 
+
+
 **Notes**
+
+
 The script only works on files located in the current directory.
+
+
 If no .tar.gz files exist, the list option may show nothing.
+
+
