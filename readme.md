@@ -1,4 +1,5 @@
-**A. File Compression Tool — Shell Script**
+My name is Nitin Yadav
+ls**A. File Compression Tool — Shell Script**
 
 A simple and interactive file compression and decompression tool written in Shell Script.
 
